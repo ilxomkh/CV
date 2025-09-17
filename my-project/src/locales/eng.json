@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "education": "Education",
+    "contacts": "Contacts"
+  },
+  "hero": {
+    "name": "Ilkhomjon Khamdamov",
+    "subtitle": "Software Engineer",
+    "download": "Download CV",
+    "contact": "Contact",
+    "description": "React Frontend engineer with experience in designing and developing user interfaces. I create modern solutions for web platforms."
+  },
+  "about": {
+    "title": "About",
+    "qualitiesTitle": "Personal qualities",
+    "location": "Tashkent, Uzbekistan",
+    "qualities": [
+      "Responsible",
+      "Attentive",
+      "Communicative",
+      "Stress-resistant",
+      "Energetic",
+      "Ready for business trips"
+    ],
+    "extra": "Additionally",
+    "driver": "Category B driver license",
+    "car": "Personal car"
+  },
+  "skills": {
+    "title": "Skills",
+    "languagesTitle": "Languages"
+  },
+  "skillsList": [
+    { "name": "JavaScript & React" },
+    { "name": "HTML & CSS" },
+    { "name": "TailwindCss" },
+    { "name": "Python & Flask" },
+    { "name": "SQLite & PostgreSQL" },
+    { "name": "ArcGIS Experience Builder (dev)" },
+    { "name": "UI & UX" }
+  ],
+  "education": {
+    "title": "Education"
+  },
+  "educationList": [
+    {
+      "title": "Artificial Intelligence",
+      "institution": "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+      "period": "2020 - 2022",
+      "location": "Tashkent",
+      "degree": "Bachelor",
+      "link": "https://tuit.uz/"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "institution": "Belarusian State University of Informatics and Radioelectronics",
+      "period": "2022 - 2024",
+      "location": "Minsk",
+      "degree": "Bachelor",
+      "link": "https://www.bsuir.by/"
+    }
+  ],
+  "languagesList": [
+    { "name": "Uzbek", "level": "Native" },
+    { "name": "Russian", "level": "Fluent" },
+    { "name": "English", "level": "B1 (Intermediate)" }
+  ],
+  "contacts": {
+    "title": "Contact me",
+    "ready": "Open to new challenges and ambitious projects in the field of frontend development and modern technologies."
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+} 

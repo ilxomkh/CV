@@ -1,0 +1,25 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ef4444 60%, #991b1b 100%);
+  border-radius: 8px;
+  min-height: 40px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(239, 68, 68, 0.08);
+  border-radius: 8px;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #ef4444 rgba(239,68,68,0.08);
+}
+
+/* Edge/IE */
+body {
+  -ms-overflow-style: -ms-autohiding-scrollbar;
+}

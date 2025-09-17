@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Oʻzim haqimda",
+    "skills": "Koʻnikmalar",
+    "education": "Taʼlim",
+    "contacts": "Aloqa"
+  },
+  "hero": {
+    "name": "Ilxomjon Xamdamov",
+    "subtitle": "Dasturiy taʼminot muhandisi",
+    "download": "CV yuklab olish",
+    "contact": "Bogʻlanish",
+    "description": "React Frontend muhandisi, foydalanuvchi interfeyslarini loyihalash va ishlab chiqish tajribasiga ega. Zamonaviy veb-yechimlar yarataman."
+  },
+  "about": {
+    "title": "Men haqimda",
+    "qualitiesTitle": "Shaxsiy sifatlar",
+    "location": "Toshkent, Oʻzbekiston",
+    "qualities": [
+      "Mas’uliyatli",
+      "Diqqatli",
+      "Kommunikativ",
+      "Stressga chidamli",
+      "Energetik",
+      "Safarlarga tayyor"
+    ],
+    "extra": "Qoʻshimcha",
+    "driver": "B toifali haydovchilik guvohnomasi",
+    "car": "Shaxsiy avtomobil"
+  },
+  "skills": {
+    "title": "Koʻnikmalar",
+    "languagesTitle": "Tillar"
+  },
+  "skillsList": [
+    { "name": "JavaScript & React" },
+    { "name": "HTML & CSS" },
+    { "name": "TailwindCss" },
+    { "name": "Python & Flask" },
+    { "name": "SQLite & PostgreSQL" },
+    { "name": "ArcGIS Experience Builder (dev)" },
+    { "name": "UI & UX" }
+  ],
+  "education": {
+    "title": "Taʼlim"
+  },
+  "educationList": [
+    {
+      "title": "Sunʼiy intellekt",
+      "institution": "Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti",
+      "period": "2020 - 2022",
+      "location": "Toshkent",
+      "degree": "Bakalavr",
+      "link": "https://tuit.uz/"
+    },
+    {
+      "title": "Sunʼiy intellekt",
+      "institution": "Belarus davlat informatika va radioelektronika universiteti",
+      "period": "2022 - 2024",
+      "location": "Minsk",
+      "degree": "Bakalavr",
+      "link": "https://www.bsuir.by/"
+    }
+  ],
+  "languagesList": [
+    { "name": "Oʻzbek", "level": "Ona tili" },
+    { "name": "Rus", "level": "Erkin" },
+    { "name": "Ingliz", "level": "B1 (Oʻrta)" }
+  ],
+  "contacts": {
+    "title": "Menga bogʻlaning",
+    "ready": "Frontend ishlab chiqish va zamonaviy texnologiyalar sohasida yangi chaqiriqlar va ulkan loyihalarga tayyorman!"
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+} 
